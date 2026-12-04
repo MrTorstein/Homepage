@@ -9245,5 +9245,12 @@
     "audio_length": 47880044,
     "available": true,
     "last_checked_at": "2026-12-03T13:15:39.811017+00:00"
+  },
+  "l_d6b68186-beb1-4f7a-bde9-232b5a8642e9": {
+    "audio_url": "https://podkast.nrk.no/fil/med_all_respekt/d6b68186-beb1-4f7a-bde9-232b5a8642e9_2840f883-78b7-40c9-9727-b9e66915d219_ID192MP3.mp3",
+    "audio_mime": "audio/mp3",
+    "audio_length": 44464940,
+    "available": true,
+    "last_checked_at": "2026-12-04T11:29:44.363979+00:00"
   }
 }
